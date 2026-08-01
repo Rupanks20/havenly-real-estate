@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-parchment text-ink font-body;
+}
+
+.font-display {
+  font-family: 'Newsreader', serif;
+}
+
+::selection {
+  background-color: #B8863E;
+  color: #F7F5F0;
+}
+
+:focus-visible {
+  outline: 2px solid #B8863E;
+  outline-offset: 2px;
+}
